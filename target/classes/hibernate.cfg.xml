@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <!-- Driver MySQL -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+
+        <!-- Adresse de la base de données -->
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/darlekradb?useSSL=false&amp;serverTimezone=UTC&amp;allowPublicKeyRetrieval=true</property>
+
+        <!-- Identifiants MySQL -->
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Yassine@2005</property>
+
+        <!-- Dialecte MySQL -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Gestion du schéma -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Affichage des requêtes SQL -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Déclaration des entités -->
+        <mapping class="com.models.User"/>
+        <mapping class="com.models.Participation"/>
+        <mapping class="com.models.ParticipationId"/>
+        <mapping class="com.models.ChargerSolde"/>
+        <mapping class="com.models.Image"/>
+        <mapping class="com.models.CompteLocataire"/>
+        <mapping class="com.models.Logement"/>
+        <mapping class="com.models.SessionCollocation"/>
+        <mapping class="com.models.Signal"/>
+        <mapping class="com.models.SignalId"/>
+        <mapping class="com.models.Reservation"/>
+    </session-factory>
+</hibernate-configuration>
